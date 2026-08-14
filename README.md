@@ -61,12 +61,10 @@ August 2024–present
 September 2024–August 2028  
 **UKRI award:** £1.6M  
 **Matched UKAEA contribution:** £1.6M  
-**Combined programme value:** **£3.2M**  
-[UKRI Gateway to Research — MR/Y015916/1](https://gtr.ukri.org/projects?ref=MR%2FY015916%2F1)
+ **Combined programme value:** **£3.2M**  
+UKRI Gateway to Research — MR/Y015916/1](https://gtr.ukri.org/projects?ref=MR%2FY015916%2F1)
 
 The fellowship develops a new **Computer Aided Validation (CAV)** methodology for determining when engineering simulations are sufficiently credible to support design and qualification decisions, while maximising the information obtained from limited, costly experiments.
-
-> British statistician George E. P. Box said, "All models are wrong, some are useful." The Computer Aided Validation framework will provide a new method for determining which engineering simulations are useful while maximising experimental information from limited test campaigns, targeting fusion-engineering problems where data are expensive, time-consuming and difficult to obtain.
 
 ### Principal research objectives
 
@@ -79,15 +77,15 @@ The fellowship develops a new **Computer Aided Validation (CAV)** methodology fo
 
 ### Research team and training
 
-Technical leadership of an integrated experimental–computational programme including:
+Technical leadership of an integrated experimental–computational programme including ~9 FTE of research staff time at UKAEA:
 
 - 1 FTE Principal Research Engineer / Fellow
-- 2.6 FTE computational research engineers
+- 3 FTE computational research engineers
 - 1 FTE Lead Research Engineer — experimental
 - 1 FTE Specialist Research Engineer — experimental
 - 2 FTE graduate research engineers
+- 1 FTE Year in Industry student per year over the programme
 - 4 co-funded PhD studentships
-- 1 Year in Industry student per year over the programme
 
 The programme deliberately integrates experimental and computational researchers rather than separating experimental design, simulation and analysis into independent activities. Graduate researchers and placement students receive combined experimental/computational training in this methodology.
 
@@ -123,14 +121,6 @@ Established UKAEA's component-validation capability at the South Yorkshire site,
 - Built a team of approximately **6 FTE** contributing directly to component-validation activities.
 - Developed experimental, computational and validation-analysis methodologies that did not previously exist as an integrated capability at UKAEA South Yorkshire.
 - Integrated the capability into major cross-divisional programmes with defined research outputs including journal publications and preprints.
-
-### Major programmes supported
-
-**Virtual Qualification for Fusion**  
-Development and demonstration of probabilistic model-validation approaches for fusion components, including data-rich high-heat-flux experiments and rigorous treatment of epistemic and aleatory uncertainty.
-
-**FUJUKEN**  
-Validation of electromagnetic simulations for fusion applications, including collaboration with QST, Japan.
 
 ### Research and data reuse
 
@@ -234,7 +224,7 @@ In addition to formal line management, I provide technical leadership and resear
 - Mentored **two staff through successful promotion-in-post processes**.
 - Mentored a Senior Research Engineer through successful **CEng MIMechE** professional registration.
 - Led recruitment campaigns spanning summer interns, Year in Industry students, graduate researchers, research engineers and senior engineering roles.
-- Supervised summer interns who subsequently progressed into doctoral research or graduate engineering roles, including at Airbus.
+- Supervised summer interns who subsequently progressed into doctoral research or graduate engineering roles in industry.
 - Mentored a Year in Industry student who subsequently completed her degree and secured a doctoral position at the University of Oxford; I now co-fund and co-supervise her PhD.
 - Currently supervise two further Year in Industry students receiving integrated experimental/computational research training.
 - Developing new **Experimental Design Engineer** job descriptions and progression routes to provide an appropriate career pathway for computational and hybrid experimental–computational researchers.
@@ -247,13 +237,15 @@ In addition to formal line management, I provide technical leadership and resear
 
 #### Imperial College London
 **An Active-Learning Optimisation Framework for Experimental Design & Simulation of Fusion Breeder Blankets**  
-Academic lead: Dr Andrew Duncan  
+Academic lead: Dr Andrew Duncan
+Student: Sean Shite  
 Start: September 2026  
 Role: Industrial co-supervisor / co-funder
 
 #### Imperial College London
 **Smart Image-Based Sensor Array Optimisation for Fusion Simulation Validation**  
-Academic lead: Dr Andrew Duncan  
+Academic lead: Dr Andrew Duncan
+Student: Lucas Pigott  
 Start: September 2025  
 Role: Industrial co-supervisor / co-funder 
 
@@ -261,25 +253,29 @@ This collaboration brings advanced statistical and machine-learning expertise in
 
 #### Swansea University
 **Validation and Uncertainty Quantification of Digital Twins**  
-Academic lead: Prof. Perumal Nithiarasu  
+Academic lead: Prof. Perumal Nithiarasu
+Student: Offer Made  
 Start: October 2026  
 Role: Industrial co-supervisor
 
 #### University of Oxford
 **Specimen Geometry Optimisation for Multi-Axial Testing Using Parametric Optimisation and Modern ML Ideation**  
-Academic lead: Prof. Clive Siviour  
+Academic lead: Prof. Clive Siviour
+Student: Lorna Sibson  
 Start: September 2026  
 Role: Industrial co-supervisor / co-funder
 
 #### University of Liverpool
 **Multi-Physics Simulation Validation for Fusion**  
 Academic lead: Dr Ksenija Dvurecenska  
+Student: Rushayva Naidu
 Start: September 2025  
 Role: Industrial co-funder
 
 #### Swansea University
 **Ray-Tracing Simulations for DIC Uncertainty Quantification for Immersed Fluid–Structure Interaction Problems in Fusion Components**  
-Academic lead: Prof. Hari Arora  
+Academic lead: Prof. Hari Arora
+Student: Michael Darcy  
 Completed: August 2026  
 Role: Industrial co-supervisor
 
@@ -332,15 +328,6 @@ One 2-hour lecture/workshop annually.
 
 All teaching material is developed independently.
 
-### Swansea University — Fusion Engineering MSc
-
-Currently developing a four-lecture sequence covering:
-
-1. Fusion mechanics of materials
-2. Fusion structural integrity and design codes
-3. Verification, validation and uncertainty quantification
-4. Experimental design, component testing and diagnostics
-
 ### Previous university teaching
 
 #### Lecturer in Aerostructures — University of Southampton
@@ -372,6 +359,8 @@ Matched UKAEA support: £1.6M
 Combined programme: **£3.2M**  
 [UKRI Gateway to Research](https://gtr.ukri.org/projects?ref=MR%2FY015916%2F1) — MR/Y015916/1
 
+Approximately **1 FTE/year of UKAEA staff effort** is additionally leveraged from aligned programmes into research supporting the FLF objectives.
+
 ### 2023 — Principal Investigator
 **UKAEA Internal Funding — Technologies for Component Qualification**  
 4.2 FTE staff resource plus £53k capital/consumables.
@@ -382,7 +371,7 @@ Combined programme: **£3.2M**
 
 ### 2019 — Principal Investigator
 **EPSRC Vacation Bursary**  
-£3,000 stipend plus £300 consumables for an undergraduate research project.
+£3k stipend plus £300 consumables for an undergraduate research project.
 
 ### 2018–2021 — Principal Investigator
 **Leverhulme Early Career Research Fellowship**  
@@ -394,13 +383,9 @@ Combined programme: **£3.2M**
 *Novel photomechanics approaches to determine the intra- and inter-laminar properties of composites at high rates of strain*  
 US$125k.
 
-### Aligned internal research investment
-
-Approximately **1 FTE/year of UKAEA staff effort** is additionally leveraged from aligned programmes into research supporting the FLF objectives.
-
 ---
 
-## Professional Service & Strategic Contributions
+## Professional Service, Memerbships & Strategic Contributions
 
 - **National Committee Member**, British Society for Strain Measurement.
 - Contributor to the **International Digital Image Correlation Society Stereo DIC Challenge**.
@@ -418,6 +403,7 @@ Approximately **1 FTE/year of UKAEA staff effort** is additionally leveraged fro
 - Panel member for the **Fusion Technology Division Landscape and Technology Strategy Review**.
 - Contributed strategic reviews and programme development for UKAEA cross-divisional **Virtual Qualification** activities.
 - Provide internal mentoring and proposal review for researchers developing fellowships and external funding applications.
+- Chartered Engineer and Member of the Institution of Mechanical Engineers (CEng, MIMechE)
 
 ---
 
@@ -668,13 +654,5 @@ Experimental and numerical investigation of fatigue-induced degradation of corti
 **Honours project:** *Contribution of the Organic and Inorganic Constituents to the Fracture Resistance of Cortical Bone*
 
 ---
-
-## Professional Qualifications & Memberships
-
-**Chartered Engineer — CEng**  
-**Member of the Institution of Mechanical Engineers — MIMechE**
-
-**National Committee Member — British Society for Strain Measurement**
-
 
 © Lloyd Fletcher. The contents of this CV are provided for reference and may not be reproduced or redistributed without permission.
