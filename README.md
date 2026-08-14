@@ -22,9 +22,10 @@ I currently lead a **£3.2M integrated experimental–computational research pro
 
 ## Current Appointments
 
-- **UKRI Future Leaders Fellow**, Applied Materials Technology Group, Fusion Technology Division, UKAEA · September 2024–present
-- **Principal Research Engineer**, Applied Materials Technology Group, Fusion Technology Division, UKAEA · February 2024–present
+- **UKRI Future Leaders Fellow**, Applied Materials Technology Group, Fusion Technology Division, UKAEA South Yorkshire · September 2024–present
+- **Principal Research Engineer**, Applied Materials Technology Group, Fusion Technology Division, UKAEA South Yorkshire · February 2024–present
 - **Visiting Lecturer**, Department of Materials Science & Engineering, University of Sheffield · August 2024–present
+- **Senior Research Engineer**, Applied Materials Technology Group, Fusion Technology Division, UKAEA South Yorkshire · August 2021–September 2024
 
 ---
 
@@ -216,33 +217,33 @@ Earlier invited seminars and lectures are retained in previous full CV records.
 
 ---
 
-## Research Outputs
+## Journal Articles & Preprints (26)
 
 ### Recent journal articles and preprints
 
-R. Spencer, L. Fletcher, R. Hamill, C. Hamelin and A. Harte,  
+**26.** R. Spencer, L. Fletcher, R. Hamill, C. Hamelin and A. Harte,<br>
 **"Design of a Materials Testing 2.0 Creep Test Using the Virtual Fields Method and Open Source Tools."**  
 *Experimental Mechanics*, 2026.  
 [DOI: 10.1007/s11340-026-01360-9](https://doi.org/10.1007/s11340-026-01360-9)
 
-J. T. Horne-Jones, M. Baxter, A. Tayeb, L. Fletcher, J. Paterson, S. Biggs-Fox and A. Harte,  
+**25.** J. T. Horne-Jones, M. Baxter, A. Tayeb, L. Fletcher, J. Paterson, S. Biggs-Fox and A. Harte,<br>
 **"Towards Virtual Qualification in Nuclear Fusion: Demonstrating Probabilistic Model Validation on a High Heat Flux Component."**  
 [arXiv:2605.11886](https://arxiv.org/abs/2605.11886), 2026. Submitted to *ASME Journal of Verification, Validation and Uncertainty Quantification*.
 
-J. Hirst, L. Sibson, A. Tayeb, B. Poole, M. Sampson, W. Bielajewa, M. Atkinson, A. Marsh, R. Spencer, R. Hamill, C. Hamelin, A. Harte and L. Fletcher,  
+**24.** J. Hirst, L. Sibson, A. Tayeb, B. Poole, M. Sampson, W. Bielajewa, M. Atkinson, A. Marsh, R. Spencer, R. Hamill, C. Hamelin, A. Harte and L. Fletcher,<br>
 **"PYVALE: A Fast, Scalable, Open-Source 2D Digital Image Correlation (DIC) Engine Capable of Handling Gigapixel Images."**  
 [arXiv:2601.12941](https://arxiv.org/abs/2601.12941), 2026. **Under review in Experimental Mechanics.**
 
-L. Fletcher, J. Hirst and W. Bielajewa,  
+**23.** L. Fletcher, J. Hirst and W. Bielajewa,<br>
 **"Riley: A Computational Framework for Higher-Order Finite Element Image Synthesis Applied to Digital Image Correlation Uncertainty Quantification."**  
 [engrXiv preprint](https://engrxiv.org/preprint/view/7300/version/9460), 2026. **Under review in Engineering with Computers.**
 
-A. Tayeb, L. Fletcher, M. Gorley, A. Harte and C. Hamelin,  
+**22.** A. Tayeb, L. Fletcher, M. Gorley, A. Harte and C. Hamelin,<br>
 **"Image-Based Deformation Measurements of Fusion Divertor Armour Under High Heat Flux Loading."**  
 *The Journal of Strain Analysis for Engineering Design*, **61**(4), 267–283, 2026.  
 [DOI: 10.1177/03093247251414309](https://doi.org/10.1177/03093247251414309)
 
-L. Fletcher and F. Pierron,  
+**21.** L. Fletcher and F. Pierron,<br>
 **"Analysing the High Strain Rate Behaviour of Cortical Bone with the Image-Based Inertial Impact (IBII) Test."**  
 *Journal of Dynamic Behavior of Materials*, **11**, 562–583, 2025.  
 [DOI: 10.1007/s40870-025-00478-6](https://doi.org/10.1007/s40870-025-00478-6)
@@ -251,101 +252,101 @@ L. Fletcher and F. Pierron,
 
 ### Earlier journal publications
 
-R. Spencer, L. Fletcher, M. Gorley, C. Hamelin and A. Harte,  
+**20.** R. Spencer, L. Fletcher, M. Gorley, C. Hamelin and A. Harte,<br>
 **"Robust Assessment of Post-Localisation Hardening Behaviour in Eurofer97 using Inverse Finite Element Methods."**  
 *Strain*, 2024.
 
-E. J. Muttio, W. G. Dettmer, J. Clarke, D. Perić, Z. Ren and L. Fletcher,  
+**19.** E. J. Muttio, W. G. Dettmer, J. Clarke, D. Perić, Z. Ren and L. Fletcher,<br>
 **"A supervised parallel optimisation framework for metaheuristic algorithms."**  
 *Swarm and Evolutionary Computation*, **84**, 101445, 2024.  
 [DOI: 10.1016/j.swevo.2023.101445](https://doi.org/10.1016/j.swevo.2023.101445)
 
-C. B. Burson-Thomas, T. J. Harvey, L. Fletcher, R. Wellman, F. Pierron and R. J. K. Wood,  
+**18.** C. B. Burson-Thomas, T. J. Harvey, L. Fletcher, R. Wellman, F. Pierron and R. J. K. Wood,<br>
 **"Investigating high-speed liquid impingement with full-field measurements."**  
 *Proceedings of the Royal Society A*, **479**, 20230023, 2023.  
 [DOI: 10.1098/rspa.2023.0023](https://doi.org/10.1098/rspa.2023.0023)
 
-L. R. Humphrey, A. J. Dubas, L. Fletcher and A. Davis,  
+**17.** L. R. Humphrey, A. J. Dubas, L. Fletcher and A. Davis,<br>
 **"Machine learning techniques for sequential learning engineering design optimisation."**  
 *Plasma Physics and Controlled Fusion*, **66**, 025002, 2023.  
 [DOI: 10.1088/1361-6587/ad11fb](https://doi.org/10.1088/1361-6587/ad11fb)
 
-T. R. Barrett, M. Bamford, B. Chuilon, T. Deighan, P. Efthymiou, L. Fletcher, M. Gorley, T. Grant, T. Hall, D. Horsley, M. Kovari and M. Tindall,  
+**16.** T. R. Barrett, M. Bamford, B. Chuilon, T. Deighan, P. Efthymiou, L. Fletcher, M. Gorley, T. Grant, T. Hall, D. Horsley, M. Kovari and M. Tindall,<br>
 **"The CHIMERA facility development programme."**  
 *Fusion Engineering and Design*, **194**, 113689, 2023.  
 [DOI: 10.1016/j.fusengdes.2023.113689](https://doi.org/10.1016/j.fusengdes.2023.113689)
 
-L. Fletcher, F. Davis, S. Dreuilhe, A. Marek and F. Pierron,  
+**15.** L. Fletcher, F. Davis, S. Dreuilhe, A. Marek and F. Pierron,<br>
 **"High strain rate elasto-plasticity identification using the image-based inertial impact test (IBII) — Part 1: Error quantification."**  
 *Strain*, **57**, e12374, 2021.  
 [DOI: 10.1111/str.12374](https://doi.org/10.1111/str.12374)
 
-L. Fletcher, F. Davis, S. Dreuilhe, A. Marek and F. Pierron,  
+**14.** L. Fletcher, F. Davis, S. Dreuilhe, A. Marek and F. Pierron,<br>
 **"High strain rate elasto-plasticity identification using the image-based inertial impact test (IBII) — Part 2: Experimental validation."**  
 *Strain*, **57**, e12375, 2021.  
 [DOI: 10.1111/str.12375](https://doi.org/10.1111/str.12375)
 
-S. Parry, L. Fletcher and F. Pierron,  
+**13.** S. Parry, L. Fletcher and F. Pierron,<br>
 **"The Off-Axis IBII Test for Composites."**  
 *Journal of Dynamic Behavior of Materials*, **7**, 127–155, 2021.  
 [DOI: 10.1007/s40870-020-00271-7](https://doi.org/10.1007/s40870-020-00271-7)
 
-J. Van Blitterswyk, L. Fletcher and F. Pierron,  
+**12.** J. Van Blitterswyk, L. Fletcher and F. Pierron,<br>
 **"Investigation of the 2D assumption in the image-based inertial impact test."**  
 *Strain*, **57**, e12369, 2021.  
 [DOI: 10.1111/str.12369](https://doi.org/10.1111/str.12369)
 
-J. Van Blitterswyk, L. Fletcher and F. Pierron,  
+**11.** J. Van Blitterswyk, L. Fletcher and F. Pierron,<br>
 **"Image-Based Inertial Impact Tests for Measuring the Interlaminar Shear Moduli of Composites."**  
 *Journal of Dynamic Behavior of Materials*, **6**, 373–398, 2020.  
 [DOI: 10.1007/s40870-020-00258-4](https://doi.org/10.1007/s40870-020-00258-4)
 
-L. Fletcher and F. Pierron,  
+**10.** L. Fletcher and F. Pierron,<br>
 **"The Image-Based Inertial Release (IBIR) Test: A New High Strain Rate Test for Stiffness Strain-Rate Sensitivity Identification."**  
 *Experimental Mechanics*, **60**, 493–508, 2020.  
 [DOI: 10.1007/s11340-019-00580-6](https://doi.org/10.1007/s11340-019-00580-6)
 
-T. Fourest, P. Bouda, L. Fletcher, D. Notta-Cuvier, E. Markiewicz, F. Pierron and B. Langrand,  
+**9.** T. Fourest, P. Bouda, L. Fletcher, D. Notta-Cuvier, E. Markiewicz, F. Pierron and B. Langrand,<br>
 **"Image-Based Inertial Impact Test for Characterisation of Strain Rate Dependency of Ti6Al4V Titanium Alloy."**  
 *Experimental Mechanics*, **60**, 235–248, 2020.  
 [DOI: 10.1007/s11340-019-00559-3](https://doi.org/10.1007/s11340-019-00559-3)
 
-F. Pierron and L. Fletcher,  
+**8.** F. Pierron and L. Fletcher,<br>
 **"Generalized stress–strain curves for IBII tests on isotropic and orthotropic materials."**  
 *Journal of Dynamic Behavior of Materials*, **5**, 180–193, 2019.  
 [DOI: 10.1007/s40870-019-00197-9](https://doi.org/10.1007/s40870-019-00197-9)
 
-L. Fletcher, J. Van-Blitterswyk and F. Pierron,  
+**7.** L. Fletcher, J. Van-Blitterswyk and F. Pierron,<br>
 **"A novel image-based inertial impact test (IBII) for the transverse properties of composites at high strain rates."**  
 *Journal of Dynamic Behavior of Materials*, **5**, 65–92, 2019.  
 [DOI: 10.1007/s40870-019-00186-y](https://doi.org/10.1007/s40870-019-00186-y)
 
-L. Fletcher and F. Pierron,  
+**6.** L. Fletcher and F. Pierron,<br>
 **"An image-based inertial impact (IBII) test for tungsten carbide cermets."**  
 *Journal of Dynamic Behavior of Materials*, **4**, 481–504, 2018.  
 [DOI: 10.1007/s40870-018-0172-4](https://doi.org/10.1007/s40870-018-0172-4)
 
-J. Van-Blitterswyk, L. Fletcher and F. Pierron,  
+**5.** J. Van-Blitterswyk, L. Fletcher and F. Pierron,<br>
 **"Image-based inertial impact test for composite interlaminar tensile properties."**  
 *Journal of Dynamic Behavior of Materials*, **4**, 543–572, 2018.  
 [DOI: 10.1007/s40870-018-0175-1](https://doi.org/10.1007/s40870-018-0175-1)
 
-J. Van-Blitterswyk, L. Fletcher and F. Pierron,  
+**4.** J. Van-Blitterswyk, L. Fletcher and F. Pierron,<br>
 **"Characterisation of the Interlaminar Properties of Composites at High Strain Rates: A Review."**  
 *Advanced Experimental Mechanics*, **2**, 3–28, 2017.  
 [DOI: 10.11395/aem.2.0_3](https://doi.org/10.11395/aem.2.0_3)
 
-M. V. Nguyen, J. Codrington, L. Fletcher, C. W. Dreyer and W. J. Sampson,  
+**3.** M. V. Nguyen, J. Codrington, L. Fletcher, C. W. Dreyer and W. J. Sampson,<br>
 **"Influence of cortical bone thickness on miniscrew microcrack formation."**  
 *American Journal of Orthodontics and Dentofacial Orthopedics*, **152**, 301–311, 2017.  
 [DOI: 10.1016/j.ajodo.2016.12.028](https://doi.org/10.1016/j.ajodo.2016.12.028)
 
-M. V. Nguyen, J. Codrington, L. Fletcher, C. W. Dreyer and W. J. Sampson,  
+**2.** M. V. Nguyen, J. Codrington, L. Fletcher, C. W. Dreyer and W. J. Sampson,<br>
 **"The influence of miniscrew insertion torque."**  
 *European Journal of Orthodontics*, 2017.  
 [DOI: 10.1093/ejo/cjx026](https://doi.org/10.1093/ejo/cjx026)
 
-L. Fletcher, J. Codrington and I. Parkinson,  
+**1.** L. Fletcher, J. Codrington and I. Parkinson,<br>
 **"Effects of fatigue induced damage on the longitudinal fracture resistance of cortical bone."**  
 *Journal of Materials Science: Materials in Medicine*, **25**, 1661–1670, 2014.  
 [DOI: 10.1007/s10856-014-5213-5](https://doi.org/10.1007/s10856-014-5213-5)
