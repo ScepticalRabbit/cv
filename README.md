@@ -31,7 +31,7 @@ I currently lead a **£3.2M integrated experimental–computational research pro
 ## Selected Leadership Achievements
 
 - **Principal Investigator of a £3.2M UKRI Future Leaders Fellowship**, leading a multidisciplinary programme of approximately **8–9 FTE**, four co-funded doctoral studentships and annual Year in Industry placements.
-- **Built UKAEA South Yorkshire's component-validation and simulation-driven experimental-design capability from the ground up**, establishing its integrated experimental–computational research group and embedding it in **Virtual Qualification for Fusion** and **FUJUKEN**, including collaboration with QST, Japan.
+- **Built UKAEA South Yorkshire's component-validation and simulation-driven experimental-design capability from the ground up**, establishing its integrated experimental–computational research group and embedding it in **Virtual Qualification for Fusion** and FUJUKEN, including collaboration with QST, Japan.
 - Founded and led development of **[Pyvale](https://github.com/Computer-Aided-Validation-Laboratory/pyvale)** and **[Riley](https://github.com/Computer-Aided-Validation-Laboratory/riley-raster)**, open-source platforms for virtual experimentation, imaging simulation and model validation; Pyvale was subsequently identified in an internal technology review as a distinctive technology for strategic investment.
 - Established simulation-driven experimental design as a UKAEA core capability, with team members now supporting cross-divisional fusion programmes.
 - Developed staff, careers and capability through successful promotion-in-post and chartership cases, fellowship and grant development, graduate training, and progression of placement students into doctoral research.
@@ -90,18 +90,14 @@ Experimental data and capability have supported research with or by the Universi
 
 Pyvale is an open-source **virtual engineering laboratory** that transforms engineering simulations into virtual experiments, processes them through realistic measurement pipelines, and supports uncertainty-quantification and model-validation studies.
 
-#### Pyvale DIC
+**Pyvale Digital Image Correlation**: Pyvale includes a dedicated high-performance two-dimensional Digital Image Correlation (DIC) engine combining a Python interface with performant compiled routines.
 
-Pyvale includes a dedicated high-performance two-dimensional Digital Image Correlation engine combining a Python interface with performant compiled routines.
+**Key capabilities**: multithreaded DIC; memory-efficient processing of extremely large experimental images; demonstrated processing of *gigapixel-scale image pairs*; performance from desktop workstations to automated and high-performance-computing workflows; and integration with Pyvale's wider virtual-experiment and validation workflow.
 
-Key capabilities: multithreaded DIC; memory-efficient processing of extremely large experimental images; demonstrated processing of **gigapixel-scale image pairs**; performance from desktop workstations to automated and high-performance-computing workflows; and integration with Pyvale's wider virtual-experiment and validation workflow.
+Pyvale DIC is already being used externally at the *University of Manchester / Henry Royce Institute* for analysis of very-high-resolution scanning-electron-microscope datasets.
 
-Pyvale DIC is already being used externally at the **University of Manchester / Henry Royce Institute** for analysis of very-high-resolution scanning-electron-microscope datasets.
-
-Associated paper:
-
-J. Hirst, L. Sibson, A. Tayeb, B. Poole, M. Sampson, W. Bielajewa, M. Atkinson, A. Marsh, R. Spencer, R. Hamill, C. Hamelin, A. Harte and L. Fletcher, **"PYVALE: A Fast, Scalable, Open-Source 2D Digital Image Correlation (DIC) Engine Capable of Handling Gigapixel Images."**  
-[arXiv:2601.12941](https://arxiv.org/abs/2601.12941), 2026. **Under review in Experimental Mechanics.**
+**Associated paper**: J. Hirst, L. Sibson, A. Tayeb, B. Poole, M. Sampson, W. Bielajewa, M. Atkinson, A. Marsh, R. Spencer, R. Hamill, C. Hamelin, A. Harte and L. Fletcher, *"PYVALE: A Fast, Scalable, Open-Source 2D Digital Image Correlation (DIC) Engine Capable of Handling Gigapixel Images."*  
+[arXiv:2601.12941](https://arxiv.org/abs/2601.12941), 2026. Under review in Experimental Mechanics.
 
 ---
 
@@ -111,20 +107,16 @@ J. Hirst, L. Sibson, A. Tayeb, B. Poole, M. Sampson, W. Bielajewa, M. Atkinson, 
 
 Riley is a high-performance scientific rasterisation and camera-simulation framework for Digital Image Correlation uncertainty quantification and simulation-driven experimental design.
 
-Key capabilities: rasterisation of linear and **higher-order finite elements**; scientific camera simulation including lens distortion and point-spread functions; supersampled image generation; high-order texture interpolation; DIC uncertainty-quantification workflows; data-oriented implementation; explicit SIMD vectorisation; and hierarchical CPU parallelisation.
+**Key capabilities**: rasterisation of linear and *higher-order finite elements*; scientific camera simulation including lens distortion and point-spread functions; supersampled image generation; high-order texture interpolation; DIC uncertainty-quantification workflows; data-oriented implementation; explicit SIMD vectorisation; and hierarchical CPU parallelisation.
 
 Novel algorithms were developed for accurate rasterisation of higher-order finite elements while retaining high computational throughput.
 
 A representative performance case processes a **5 MP stereo sequence comprising 64 frames per camera in approximately 2.7 seconds**.
 
-Riley is being developed as the high-performance rendering backend for Pyvale, enabling integrated workflows such as:
+Riley is being developed as the high-performance rendering backend for Pyvale, enabling integrated workflows such as: *FE model → Riley → Pyvale DIC → post-processing → inverse analysis / model validation*
 
-**FE model → Riley → Pyvale DIC → post-processing → inverse analysis / model validation**
-
-Associated paper:
-
-L. Fletcher, J. Hirst and W. Bielajewa, **"Riley: A Computational Framework for Higher-Order Finite Element Image Synthesis Applied to Digital Image Correlation Uncertainty Quantification."**  
-[engrXiv preprint](https://engrxiv.org/preprint/view/7300/version/9460), 2026. **Under review in Engineering with Computers.**
+**Associated paper**: L. Fletcher, J. Hirst and W. Bielajewa, *"Riley: A Computational Framework for Higher-Order Finite Element Image Synthesis Applied to Digital Image Correlation Uncertainty Quantification."*
+[engrXiv preprint](https://engrxiv.org/preprint/view/7300/version/9460), 2026. Under review in Engineering with Computers.
 
 ---
 
@@ -148,30 +140,22 @@ In addition to formal line management, I provide technical leadership and resear
 
 ### Current and recent doctoral projects
 
-#### Imperial College London
-**An Active-Learning Optimisation Framework for Experimental Design & Simulation of Fusion Breeder Blankets** · Academic lead: Dr Andrew Duncan · Student: Sean Shite · Start: September 2026 · Role: Industrial co-supervisor / co-funder
+**Imperial College London**: *An Active-Learning Optimisation Framework for Experimental Design & Simulation of Fusion Breeder Blankets* · Academic lead: Dr Andrew Duncan · Student: Sean Shite · Start: September 2026 · Role: Industrial co-supervisor / co-funder
 
-#### Imperial College London
-**Smart Image-Based Sensor Array Optimisation for Fusion Simulation Validation** · Academic lead: Dr Andrew Duncan · Student: Lucas Pigott · Start: September 2025 · Role: Industrial co-supervisor / co-funder
+**Imperial College London**: *Smart Image-Based Sensor Array Optimisation for Fusion Simulation Validation* · Academic lead: Dr Andrew Duncan · Student: Lucas Pigott · Start: September 2025 · Role: Industrial co-supervisor / co-funder
 
-This collaboration brings advanced statistical and machine-learning expertise into UKAEA's experimental-design programme.
+**Swansea University**: *Validation and Uncertainty Quantification of Digital Twins* · Academic lead: Prof. Perumal Nithiarasu · Student: Offer Made · Start: October 2026 · Role: Industrial co-supervisor
 
-#### Swansea University
-**Validation and Uncertainty Quantification of Digital Twins** · Academic lead: Prof. Perumal Nithiarasu · Student: Offer Made · Start: October 2026 · Role: Industrial co-supervisor
+**University of Oxford**: *Specimen Geometry Optimisation for Multi-Axial Testing Using Parametric Optimisation and Modern ML Ideation* · Academic lead: Prof. Clive Siviour · Student: Lorna Sibson · Start: September 2026 · Role: Industrial co-supervisor / co-funder
 
-#### University of Oxford
-**Specimen Geometry Optimisation for Multi-Axial Testing Using Parametric Optimisation and Modern ML Ideation** · Academic lead: Prof. Clive Siviour · Student: Lorna Sibson · Start: September 2026 · Role: Industrial co-supervisor / co-funder
+**University of Liverpool**: *Multi-Physics Simulation Validation for Fusion* · Academic lead: Dr Ksenija Dvurecenska · Student: Rushayva Naidu · Start: September 2025 · Role: Industrial co-funder
 
-#### University of Liverpool
-**Multi-Physics Simulation Validation for Fusion** · Academic lead: Dr Ksenija Dvurecenska · Student: Rushayva Naidu · Start: September 2025 · Role: Industrial co-funder
-
-#### Swansea University
-**Ray-Tracing Simulations for DIC Uncertainty Quantification for Immersed Fluid–Structure Interaction Problems in Fusion Components** · Academic lead: Prof. Hari Arora · Student: Michael Darcy · Completed: August 2026 · Role: Industrial co-supervisor
+**Swansea University**: *Ray-Tracing Simulations for DIC Uncertainty Quantification for Immersed Fluid–Structure Interaction Problems in Fusion Components* · Academic lead: Prof. Hari Arora · Student: Michael Darcy · Completed: August 2026 · Role: Industrial co-supervisor
 
 
 ### Previous Academic Doctoral Supervision
 
-**University of Southampton:** **Panagiota Tavianatou** — Primary supervision, inverse identification methods for extracting multiple mechanical properties of bone from data-rich experiments; **Jared Van Blitterswyk** — Co-supervision, high-strain-rate testing and image-based identification of composite properties; **Sam Parry** — Co-supervision, high-strain-rate testing of composite materials using image-based inertial methods.
+**University of Southampton**: *Panagiota Tavianatou* — Primary supervision, inverse identification methods for extracting multiple mechanical properties of bone from data-rich experiments; *Jared Van Blitterswyk* — Co-supervision, high-strain-rate testing and image-based identification of composite properties; *Sam Parry* — Co-supervision, high-strain-rate testing of composite materials using image-based inertial methods.
 
 **Colorado School of Mines:** **Andrew Matejunas** — Co-supervision with Dr Leslie Lamberson, high-strain-rate experimental methods for viscoelastic constitutive identification.
 
@@ -236,8 +220,6 @@ Earlier invited seminars and lectures are retained in previous full CV records.
 
 ### Recent journal articles and preprints
 
-#### 2026
-
 R. Spencer, L. Fletcher, R. Hamill, C. Hamelin and A. Harte,  
 **"Design of a Materials Testing 2.0 Creep Test Using the Virtual Fields Method and Open Source Tools."**  
 *Experimental Mechanics*, 2026.  
@@ -260,8 +242,6 @@ A. Tayeb, L. Fletcher, M. Gorley, A. Harte and C. Hamelin,
 *The Journal of Strain Analysis for Engineering Design*, **61**(4), 267–283, 2026.  
 [DOI: 10.1177/03093247251414309](https://doi.org/10.1177/03093247251414309)
 
-#### 2025
-
 L. Fletcher and F. Pierron,  
 **"Analysing the High Strain Rate Behaviour of Cortical Bone with the Image-Based Inertial Impact (IBII) Test."**  
 *Journal of Dynamic Behavior of Materials*, **11**, 562–583, 2025.  
@@ -271,8 +251,6 @@ L. Fletcher and F. Pierron,
 
 ### Earlier journal publications
 
-#### 2024
-
 R. Spencer, L. Fletcher, M. Gorley, C. Hamelin and A. Harte,  
 **"Robust Assessment of Post-Localisation Hardening Behaviour in Eurofer97 using Inverse Finite Element Methods."**  
 *Strain*, 2024.
@@ -281,8 +259,6 @@ E. J. Muttio, W. G. Dettmer, J. Clarke, D. Perić, Z. Ren and L. Fletcher,
 **"A supervised parallel optimisation framework for metaheuristic algorithms."**  
 *Swarm and Evolutionary Computation*, **84**, 101445, 2024.  
 [DOI: 10.1016/j.swevo.2023.101445](https://doi.org/10.1016/j.swevo.2023.101445)
-
-#### 2023
 
 C. B. Burson-Thomas, T. J. Harvey, L. Fletcher, R. Wellman, F. Pierron and R. J. K. Wood,  
 **"Investigating high-speed liquid impingement with full-field measurements."**  
@@ -298,8 +274,6 @@ T. R. Barrett, M. Bamford, B. Chuilon, T. Deighan, P. Efthymiou, L. Fletcher, M.
 **"The CHIMERA facility development programme."**  
 *Fusion Engineering and Design*, **194**, 113689, 2023.  
 [DOI: 10.1016/j.fusengdes.2023.113689](https://doi.org/10.1016/j.fusengdes.2023.113689)
-
-#### 2021
 
 L. Fletcher, F. Davis, S. Dreuilhe, A. Marek and F. Pierron,  
 **"High strain rate elasto-plasticity identification using the image-based inertial impact test (IBII) — Part 1: Error quantification."**  
@@ -321,8 +295,6 @@ J. Van Blitterswyk, L. Fletcher and F. Pierron,
 *Strain*, **57**, e12369, 2021.  
 [DOI: 10.1111/str.12369](https://doi.org/10.1111/str.12369)
 
-#### 2020
-
 J. Van Blitterswyk, L. Fletcher and F. Pierron,  
 **"Image-Based Inertial Impact Tests for Measuring the Interlaminar Shear Moduli of Composites."**  
 *Journal of Dynamic Behavior of Materials*, **6**, 373–398, 2020.  
@@ -338,8 +310,6 @@ T. Fourest, P. Bouda, L. Fletcher, D. Notta-Cuvier, E. Markiewicz, F. Pierron an
 *Experimental Mechanics*, **60**, 235–248, 2020.  
 [DOI: 10.1007/s11340-019-00559-3](https://doi.org/10.1007/s11340-019-00559-3)
 
-#### 2019
-
 F. Pierron and L. Fletcher,  
 **"Generalized stress–strain curves for IBII tests on isotropic and orthotropic materials."**  
 *Journal of Dynamic Behavior of Materials*, **5**, 180–193, 2019.  
@@ -350,8 +320,6 @@ L. Fletcher, J. Van-Blitterswyk and F. Pierron,
 *Journal of Dynamic Behavior of Materials*, **5**, 65–92, 2019.  
 [DOI: 10.1007/s40870-019-00186-y](https://doi.org/10.1007/s40870-019-00186-y)
 
-#### 2018
-
 L. Fletcher and F. Pierron,  
 **"An image-based inertial impact (IBII) test for tungsten carbide cermets."**  
 *Journal of Dynamic Behavior of Materials*, **4**, 481–504, 2018.  
@@ -361,8 +329,6 @@ J. Van-Blitterswyk, L. Fletcher and F. Pierron,
 **"Image-based inertial impact test for composite interlaminar tensile properties."**  
 *Journal of Dynamic Behavior of Materials*, **4**, 543–572, 2018.  
 [DOI: 10.1007/s40870-018-0175-1](https://doi.org/10.1007/s40870-018-0175-1)
-
-#### 2017
 
 J. Van-Blitterswyk, L. Fletcher and F. Pierron,  
 **"Characterisation of the Interlaminar Properties of Composites at High Strain Rates: A Review."**  
@@ -378,8 +344,6 @@ M. V. Nguyen, J. Codrington, L. Fletcher, C. W. Dreyer and W. J. Sampson,
 **"The influence of miniscrew insertion torque."**  
 *European Journal of Orthodontics*, 2017.  
 [DOI: 10.1093/ejo/cjx026](https://doi.org/10.1093/ejo/cjx026)
-
-#### 2014
 
 L. Fletcher, J. Codrington and I. Parkinson,  
 **"Effects of fatigue induced damage on the longitudinal fracture resistance of cortical bone."**  
