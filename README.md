@@ -19,13 +19,17 @@ My research addresses the overarching question:
 
 I develop methods that link simulation and data-rich experiments so that engineering models can be validated and used to support real-world design and qualification decisions. My work centres on **simulation-driven experimental design, validation and uncertainty quantification, scientific software, image-based measurement and data-rich experiments**, with a particular focus on extracting maximum information from limited and expensive fusion-engineering test campaigns.
 
-I currently lead a **£3.2M integrated experimental–computational research programme** through a UKRI Future Leaders Fellowship, developing new methodologies and open-source tools for digital design qualification.
+I currently lead a **£3.2M integrated experimental–computational research programme** through a UKRI Future Leaders Fellowship (FLF), developing new methodologies and open-source tools for digital design qualification.
 
 ---
 
 ## Current Appointments
 
-### Principal Research Engineer & UKRI Future Leaders Fellow
+### UKRI Future Leaders Fellow
+**Applied Materials Technology Group, Fusion Technology Division, UKAEA**  
+September 2024–present
+
+### Principal Research Engineer
 **Applied Materials Technology Group, Fusion Technology Division, UKAEA**  
 February 2024–present
 
@@ -33,23 +37,19 @@ February 2024–present
 **Department of Materials Science & Engineering, University of Sheffield**  
 August 2024–present
 
-### Senior Research Engineer
-**Applied Materials Technology Group, Fusion Technology Division, UKAEA**  
-August 2021–February 2024
-
 ---
 
 ## Research Leadership & Key Achievements
 
 - **Principal Investigator of a £3.2M UKRI Future Leaders Fellowship programme**, *A Computer Aided Validation (CAV) Framework for Digital Design Qualification*, comprising £1.6M UKRI funding and £1.6M matched UKAEA support.
 - **Built UKAEA South Yorkshire's component-validation and simulation-driven experimental-design capability from the ground up**, establishing an integrated experimental and computational research group focused on qualification of components for extreme fusion environments.
-- Established a multidisciplinary FLF programme spanning approximately **8–9 FTE of researchers and engineers**, four co-funded doctoral studentships and annual Year in Industry placements, integrating experimental mechanics, scientific computing, machine learning and statistics.
+- Established a multidisciplinary FLF research programme spanning approximately **8–9 FTE of researchers and engineers**, four co-funded doctoral studentships and annual year in Industry placements, integrating experimental mechanics, scientific computing, machine learning and statistics.
 - Founded and lead development of **[Pyvale](https://github.com/Computer-Aided-Validation-Laboratory/pyvale)**, an open-source virtual engineering laboratory for simulation-driven experimental design, virtual sensor deployment, measurement uncertainty and model validation.
 - Founded and lead development of **[Riley](https://github.com/Computer-Aided-Validation-Laboratory/riley-raster)**, a high-performance scientific rasterisation and camera-simulation framework for virtual imaging, higher-order finite elements and Digital Image Correlation uncertainty quantification.
 - Embedded component-validation capability into major cross-divisional UKAEA programmes including **Virtual Qualification for Fusion** and **FUJUKEN**, including international collaboration with QST, Japan.
 - Helped establish **simulation-driven experimental design as a core capability within UKAEA**, contributing to the division's digital-first strategy. Pyvale was subsequently ranked highly in an internal technology review as a distinctive technology for further strategic investment.
 - Built and developed a hybrid experimental–computational team whose members now provide core experimental-design and validation capability to cross-divisional fusion programmes.
-- Developed a strong record of **staff mentoring and career development**, including successful promotion-in-post cases, professional registration, fellowship and grant development, graduate development and progression of placement students into doctoral research.
+- Developed a strong record of **staff mentoring and career development**, including successful promotion-in-post cases, professional registration & chartership, fellowship and grant development, graduate development and progression of placement students into doctoral research.
 
 ---
 
@@ -66,8 +66,6 @@ September 2024–August 2028
 
 The fellowship develops a new **Computer Aided Validation (CAV)** methodology for determining when engineering simulations are sufficiently credible to support design and qualification decisions, while maximising the information obtained from limited, costly experiments.
 
-As stated in the original proposal:
-
 > British statistician George E. P. Box said, "All models are wrong, some are useful." The Computer Aided Validation framework will provide a new method for determining which engineering simulations are useful while maximising experimental information from limited test campaigns, targeting fusion-engineering problems where data are expensive, time-consuming and difficult to obtain.
 
 ### Principal research objectives
@@ -76,7 +74,7 @@ As stated in the original proposal:
 - Optimise experiments to maximise information for simulation validation.
 - Quantify and minimise measurement and experimental uncertainty.
 - Develop rigorous workflows connecting engineering simulations, experimental measurements and model-validation metrics.
-- Create a validated **virtual engineering laboratory — Pyvale —** allowing engineers to optimise validation experiments digitally before entering the physical laboratory.
+- Create a validated **virtual engineering laboratory — Pyvale** allowing engineers to optimise validation experiments digitally before entering the physical laboratory.
 - Demonstrate the methodology on increasingly complex fusion-engineering validation problems.
 
 ### Research team and training
@@ -121,7 +119,7 @@ Established UKAEA's component-validation capability at the South Yorkshire site,
 
 - Established the component-validation laboratory and associated computational infrastructure.
 - Secured **>£100k initial capital investment** in imaging, experimental and computational equipment.
-- Secured a further **~£100k investment in electromagnetic-loading rigs and instrumentation** through FUJUKEN.
+- Enabled a further **~£100k investment in electromagnetic-loading rigs and instrumentation** through FUJUKEN.
 - Built a team of approximately **6 FTE** contributing directly to component-validation activities.
 - Developed experimental, computational and validation-analysis methodologies that did not previously exist as an integrated capability at UKAEA South Yorkshire.
 - Integrated the capability into major cross-divisional programmes with defined research outputs including journal publications and preprints.
@@ -161,10 +159,6 @@ Pyvale is an open-source **virtual engineering laboratory** for simulation-drive
 **Languages:** Python, C++  
 **Licence:** MIT
 
-The long-term workflow is:
-
-**Finite-element simulation → virtual experiment → simulated measurement → experimental processing → inverse analysis / model validation**
-
 #### Pyvale DIC
 
 Pyvale includes a dedicated high-performance two-dimensional Digital Image Correlation engine combining a Python interface with performant compiled routines.
@@ -199,9 +193,7 @@ Riley is a high-performance scientific rasterisation and camera-simulation frame
 Key capabilities include:
 
 - rasterisation of linear and **higher-order finite elements**;
-- scientific camera simulation;
-- lens-distortion modelling;
-- point-spread-function modelling;
+- scientific camera simulation including: lens-distortion and point-spread-functions;
 - supersampled image generation;
 - high-order texture interpolation;
 - DIC uncertainty-quantification workflows;
@@ -228,9 +220,9 @@ L. Fletcher, J. Hirst and W. Bielajewa, **"Riley: A Computational Framework for 
 
 Current line-management responsibility spans staff from early-career engineers through to Lead Research Engineers:
 
-- 2 × Lead Research Engineers — Grade H
-- 1 × Senior Research Engineer — Grade G
-- 3 × Research Engineers — Grade E
+- 2 × Lead Research Engineer
+- 1 × Senior Research Engineer
+- 3 × Research Engineers 
 
 In addition to formal line management, I provide technical leadership and research mentorship across the full multidisciplinary Future Leaders Fellowship team.
 
@@ -254,39 +246,18 @@ In addition to formal line management, I provide technical leadership and resear
 ### Current and recent doctoral projects
 
 #### Imperial College London
-**Smart Image-Based Sensor Array Optimisation for Fusion Simulation Validation**  
-Academic lead: Dr Andrew Duncan  
-Start: September 2025  
-Role: Industrial co-supervisor
-
-This collaboration brings advanced statistical and machine-learning expertise into UKAEA's experimental-design programme.
-
-#### Imperial College London
 **An Active-Learning Optimisation Framework for Experimental Design & Simulation of Fusion Breeder Blankets**  
 Academic lead: Dr Andrew Duncan  
 Start: September 2026  
-Role: Industrial co-supervisor
-
-#### University of Liverpool
-**Multi-Physics Simulation Validation for Fusion**  
-Academic lead: Dr Ksenija Dvurecenska  
-Start: September 2025  
-Role: Industrial co-supervisor
-
-#### University of Oxford
-**Specimen Geometry Optimisation for Multi-Axial Testing Using Parametric Optimisation and Modern ML Ideation**  
-Student: Lorna Sibson  
-Academic lead: Prof. Clive Siviour  
-Start: September 2026  
 Role: Industrial co-supervisor / co-funder
 
-Lorna previously completed a Year in Industry placement within my UKAEA research group.
+#### Imperial College London
+**Smart Image-Based Sensor Array Optimisation for Fusion Simulation Validation**  
+Academic lead: Dr Andrew Duncan  
+Start: September 2025  
+Role: Industrial co-supervisor / co-funder 
 
-#### Swansea University
-**Ray-Tracing Simulations for DIC Uncertainty Quantification for Immersed Fluid–Structure Interaction Problems in Fusion Components**  
-Academic lead: Prof. Hari Arora  
-Completed: August 2026  
-Role: Industrial co-supervisor
+This collaboration brings advanced statistical and machine-learning expertise into UKAEA's experimental-design programme.
 
 #### Swansea University
 **Validation and Uncertainty Quantification of Digital Twins**  
@@ -294,7 +265,26 @@ Academic lead: Prof. Perumal Nithiarasu
 Start: October 2026  
 Role: Industrial co-supervisor
 
-### Previous doctoral supervision
+#### University of Oxford
+**Specimen Geometry Optimisation for Multi-Axial Testing Using Parametric Optimisation and Modern ML Ideation**  
+Academic lead: Prof. Clive Siviour  
+Start: September 2026  
+Role: Industrial co-supervisor / co-funder
+
+#### University of Liverpool
+**Multi-Physics Simulation Validation for Fusion**  
+Academic lead: Dr Ksenija Dvurecenska  
+Start: September 2025  
+Role: Industrial co-funder
+
+#### Swansea University
+**Ray-Tracing Simulations for DIC Uncertainty Quantification for Immersed Fluid–Structure Interaction Problems in Fusion Components**  
+Academic lead: Prof. Hari Arora  
+Completed: August 2026  
+Role: Industrial co-supervisor
+
+
+### Previous Academic Doctoral Supervision
 
 #### University of Southampton
 
@@ -346,7 +336,7 @@ All teaching material is developed independently.
 
 Currently developing a four-lecture sequence covering:
 
-1. Fusion materials
+1. Fusion mechanics of materials
 2. Fusion structural integrity and design codes
 3. Verification, validation and uncertainty quantification
 4. Experimental design, component testing and diagnostics
@@ -369,15 +359,6 @@ Currently developing a four-lecture sequence covering:
 **Tutoring:** Materials; Object-Oriented Programming in C++; Programming for Engineers; Engineering Design and Communication; Stress Analysis and Design; Finite Element Analysis; Fracture Mechanics.
 
 Student evaluation scores for Aerospace Structural Analysis and Design improved from **5.8/7 to 6.3/7** during the three years in which I taught the course.
-
----
-
-## Academic & Industrial Advisory Activities
-
-### University of Sheffield
-**Industrial Advisory Board Member — Materials Engineering**
-
-Provide industrial input into curriculum development and alignment of undergraduate materials-engineering education with emerging engineering and research needs.
 
 ---
 
@@ -694,3 +675,6 @@ Experimental and numerical investigation of fatigue-induced degradation of corti
 **Member of the Institution of Mechanical Engineers — MIMechE**
 
 **National Committee Member — British Society for Strain Measurement**
+
+
+© Lloyd Fletcher. The contents of this CV are provided for reference and may not be reproduced or redistributed without permission.
